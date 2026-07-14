@@ -2,14 +2,14 @@
 
   BS Artificial Intelligence & Robotics Student at the University of Lahore
 
-　・ Passionate about:
+　## Passionate about:
 - Artificial Intelligence
 - Machine Learning
 - Robotics
 - Data Analysis
 - Python Development
 
-　・ Skills
+　## Skills
 - Python
 - C++
 - Arduino
@@ -19,6 +19,6 @@
 - Git & GitHub
 - Linux
 
-　・ Connect with me
+　## Connect with me
 - GitHub: https://github.com/SamiaaZahid
 - LinkedIn: https://linkedin.com/in/samia-zahid-92714436a
