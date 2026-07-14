@@ -1,4 +1,4 @@
-# Hi, I'm Samia Zahid 👋
+# Hi, I'm Samia Zahid 
 
 **BS Artificial Intelligence & Robotics Student at the University of Lahore**
 
