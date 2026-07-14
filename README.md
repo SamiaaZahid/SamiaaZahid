@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Samia Zahid 
 
-<!--
-**SamiaaZahid/SamiaaZahid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  BS Artificial Intelligence & Robotics Student at the University of Lahore
 
-Here are some ideas to get you started:
+　・ Passionate about:
+- Artificial Intelligence
+- Machine Learning
+- Robotics
+- Data Analysis
+- Python Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+　・ Skills
+- Python
+- C++
+- Arduino
+- Streamlit
+- Pandas
+- Plotly
+- Git & GitHub
+- Linux
+
+　・ Connect with me
+- GitHub: https://github.com/SamiaaZahid
+- LinkedIn: https://linkedin.com/in/samia-zahid-92714436a
