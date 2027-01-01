@@ -5,16 +5,16 @@
       "hygiene_done": true,
       "meta_sha": "58cf1545a26a",
       "readme_ok": true,
-      "readme_sha": "ba151a9fbb39",
-      "sha": "ba151a9fbb39"
+      "readme_sha": "044a1461a043",
+      "sha": "044a1461a043"
     },
     "CareerMate-AI": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "1770df486d11",
       "readme_ok": true,
-      "readme_sha": "4eea6d68df8c",
-      "sha": "4eea6d68df8c"
+      "readme_sha": "0e3b8d91e215",
+      "sha": "0e3b8d91e215"
     },
     "Git-history-explorer": {
       "badges_done": true,
@@ -29,16 +29,24 @@
       "hygiene_done": true,
       "meta_sha": "df109b4f14f5",
       "readme_ok": true,
-      "readme_sha": "88cdda6f00f4",
-      "sha": "88cdda6f00f4"
+      "readme_sha": "e65341bbec12",
+      "sha": "e65341bbec12"
     },
     "Introduction-to-Artificial-Intelligence": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "8fd87613ab6c",
       "readme_ok": true,
-      "readme_sha": "36d64003a3ee",
-      "sha": "36d64003a3ee"
+      "readme_sha": "4cf33dac26bd",
+      "sha": "4cf33dac26bd"
+    },
+    "MeowSense": {
+      "badges_done": true,
+      "hygiene_done": true,
+      "meta_sha": "b1e917be908d",
+      "readme_ok": true,
+      "readme_sha": "b1e917be908d",
+      "sha": "b1e917be908d"
     },
     "SamiaaZahid": {
       "badges_done": false,
@@ -46,23 +54,23 @@
       "meta_sha": "",
       "readme_ok": false,
       "readme_sha": "",
-      "sha": "adb2cd7b323b"
+      "sha": "2b9427594b7b"
     },
     "ScamShield-AI": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "f5af22e98e28",
       "readme_ok": true,
-      "readme_sha": "1e76befe2804",
-      "sha": "1e76befe2804"
+      "readme_sha": "c4205fd07356",
+      "sha": "c4205fd07356"
     },
     "Team-Stark": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "f0a4273d77e4",
       "readme_ok": true,
-      "readme_sha": "13e93a154af1",
-      "sha": "13e93a154af1"
+      "readme_sha": "e83224fe6d33",
+      "sha": "e83224fe6d33"
     },
     "Verity-AI": {
       "badges_done": true,
@@ -85,16 +93,16 @@
       "hygiene_done": true,
       "meta_sha": "bab6dc9fc74f",
       "readme_ok": true,
-      "readme_sha": "2dd83ad79545",
-      "sha": "2dd83ad79545"
+      "readme_sha": "b6a1ceb82c15",
+      "sha": "b6a1ceb82c15"
     },
     "aws-portfolio": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "c318c09ee751",
       "readme_ok": true,
-      "readme_sha": "01a94f112bfb",
-      "sha": "01a94f112bfb"
+      "readme_sha": "23b6d25f8411",
+      "sha": "23b6d25f8411"
     },
     "oris": {
       "badges_done": true,
@@ -109,40 +117,40 @@
       "hygiene_done": true,
       "meta_sha": "8e47433a151c",
       "readme_ok": true,
-      "readme_sha": "d2f6b952cc39",
-      "sha": "d2f6b952cc39"
+      "readme_sha": "07a55b199158",
+      "sha": "07a55b199158"
     },
     "samia-portfolio": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "aed1a8ab72c7",
       "readme_ok": true,
-      "readme_sha": "a8a267a34734",
-      "sha": "a8a267a34734"
+      "readme_sha": "26d123791f78",
+      "sha": "26d123791f78"
     },
     "us-mortality-dashboard": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "11487634e848",
       "readme_ok": true,
-      "readme_sha": "61b0d28d31cc",
-      "sha": "61b0d28d31cc"
+      "readme_sha": "a37cb8cd624a",
+      "sha": "a37cb8cd624a"
     },
     "voice-assistant": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "6ad4a47424b5",
       "readme_ok": true,
-      "readme_sha": "0e1c0151acc7",
-      "sha": "0e1c0151acc7"
+      "readme_sha": "e73fe7a7fcd9",
+      "sha": "e73fe7a7fcd9"
     },
     "word-guessing-game": {
       "badges_done": true,
       "hygiene_done": true,
       "meta_sha": "21729e5885df",
       "readme_ok": true,
-      "readme_sha": "565d11048edb",
-      "sha": "565d11048edb"
+      "readme_sha": "1736b226569d",
+      "sha": "1736b226569d"
     }
   }
 }

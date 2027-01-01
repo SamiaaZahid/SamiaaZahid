@@ -1,5 +1,37 @@
 [
   {
+    "name": "MeowSense",
+    "description": "A cat meow analyzer powered by Google YAMNet embeddings and a Keras classifier, built with HTML and JavaScript.",
+    "topics": [
+      "audio-classification",
+      "cat-meows",
+      "keras",
+      "yamnet",
+      "machine-learning"
+    ],
+    "language": "HTML",
+    "stars": 0,
+    "html_url": "https://github.com/SamiaaZahid/MeowSense",
+    "homepage": "https://meow-sense.vercel.app/",
+    "updated_at": "2027-01-01T21:08:03Z"
+  },
+  {
+    "name": "us-mortality-dashboard",
+    "description": "An interactive Streamlit dashboard for analyzing US mortality trends.",
+    "topics": [
+      "cdc-data",
+      "data-visualization",
+      "mortality-dashboard",
+      "python",
+      "streamlit"
+    ],
+    "language": "Python",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/us-mortality-dashboard",
+    "homepage": "https://us-mortality-dashboard.streamlit.app/",
+    "updated_at": "2027-01-01T16:04:16Z"
+  },
+  {
     "name": "samia-portfolio",
     "description": "Personal portfolio website featuring AI and robotics projects with an integrated Gemini API chatbot assistant.",
     "topics": [
@@ -46,22 +78,6 @@
     "html_url": "https://github.com/SamiaaZahid/GitDefender",
     "homepage": "",
     "updated_at": "2027-01-01T15:49:29Z"
-  },
-  {
-    "name": "us-mortality-dashboard",
-    "description": "An interactive Streamlit dashboard for analyzing US mortality trends.",
-    "topics": [
-      "cdc-data",
-      "data-visualization",
-      "mortality-dashboard",
-      "python",
-      "streamlit"
-    ],
-    "language": "Python",
-    "stars": 1,
-    "html_url": "https://github.com/SamiaaZahid/us-mortality-dashboard",
-    "homepage": "",
-    "updated_at": "2027-01-01T15:26:13Z"
   },
   {
     "name": "voice-assistant",
