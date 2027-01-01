@@ -1,75 +1,129 @@
 {
   "repos": {
     "AI-ML-Assignment": {
+      "hygiene_done": true,
       "meta_sha": "58cf1545a26a",
+      "readme_ok": true,
+      "readme_sha": "58cf1545a26a",
       "sha": "58cf1545a26a"
     },
     "CareerMate-AI": {
+      "hygiene_done": true,
       "meta_sha": "1770df486d11",
+      "readme_ok": true,
+      "readme_sha": "1770df486d11",
       "sha": "1770df486d11"
     },
     "Git-history-explorer": {
+      "hygiene_done": true,
       "meta_sha": "9e053248a3be",
+      "readme_ok": true,
+      "readme_sha": "9e053248a3be",
       "sha": "9e053248a3be"
     },
     "GitDefender": {
+      "hygiene_done": true,
       "meta_sha": "df109b4f14f5",
-      "sha": "df109b4f14f5"
+      "readme_ok": true,
+      "readme_sha": "905a92e64d60",
+      "sha": "905a92e64d60"
     },
     "Introduction-to-Artificial-Intelligence": {
+      "hygiene_done": true,
       "meta_sha": "8fd87613ab6c",
+      "readme_ok": true,
+      "readme_sha": "8fd87613ab6c",
       "sha": "8fd87613ab6c"
     },
     "SamiaaZahid": {
+      "hygiene_done": false,
       "meta_sha": "",
-      "sha": "ab49b40fd965"
+      "readme_ok": false,
+      "readme_sha": "",
+      "sha": "805e1981c28e"
     },
     "ScamShield-AI": {
-      "meta_sha": "",
+      "hygiene_done": true,
+      "meta_sha": "f5af22e98e28",
+      "readme_ok": true,
+      "readme_sha": "f5af22e98e28",
       "sha": "f5af22e98e28"
     },
     "Team-Stark": {
+      "hygiene_done": true,
       "meta_sha": "f0a4273d77e4",
+      "readme_ok": true,
+      "readme_sha": "f0a4273d77e4",
       "sha": "f0a4273d77e4"
     },
     "Verity-AI": {
+      "hygiene_done": true,
       "meta_sha": "abcf5634416e",
+      "readme_ok": true,
+      "readme_sha": "abcf5634416e",
       "sha": "abcf5634416e"
     },
     "ai-career-guidance": {
+      "hygiene_done": true,
       "meta_sha": "836964cfb56c",
+      "readme_ok": true,
+      "readme_sha": "836964cfb56c",
       "sha": "836964cfb56c"
     },
     "ai-quiz-generator": {
+      "hygiene_done": true,
       "meta_sha": "bab6dc9fc74f",
+      "readme_ok": true,
+      "readme_sha": "bab6dc9fc74f",
       "sha": "bab6dc9fc74f"
     },
     "aws-portfolio": {
+      "hygiene_done": true,
       "meta_sha": "c318c09ee751",
+      "readme_ok": true,
+      "readme_sha": "c318c09ee751",
       "sha": "c318c09ee751"
     },
     "oris": {
+      "hygiene_done": true,
       "meta_sha": "2b5674a1518a",
+      "readme_ok": true,
+      "readme_sha": "2b5674a1518a",
       "sha": "2b5674a1518a"
     },
     "ride-hailing-system": {
+      "hygiene_done": true,
       "meta_sha": "8e47433a151c",
+      "readme_ok": true,
+      "readme_sha": "8e47433a151c",
       "sha": "8e47433a151c"
     },
     "samia-portfolio": {
-      "meta_sha": "",
+      "hygiene_done": true,
+      "meta_sha": "aed1a8ab72c7",
+      "readme_ok": true,
+      "readme_sha": "aed1a8ab72c7",
       "sha": "aed1a8ab72c7"
     },
     "us-mortality-dashboard": {
+      "hygiene_done": true,
       "meta_sha": "11487634e848",
+      "readme_ok": true,
+      "readme_sha": "11487634e848",
       "sha": "11487634e848"
     },
     "voice-assistant": {
+      "hygiene_done": true,
       "meta_sha": "6ad4a47424b5",
+      "readme_ok": true,
+      "readme_sha": "6ad4a47424b5",
       "sha": "6ad4a47424b5"
     },
     "word-guessing-game": {
+      "hygiene_done": true,
       "meta_sha": "21729e5885df",
+      "readme_ok": true,
+      "readme_sha": "21729e5885df",
       "sha": "21729e5885df"
     }
   }

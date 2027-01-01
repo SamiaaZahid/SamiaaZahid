@@ -1,32 +1,276 @@
 [
   {
-    "date": "2026-08",
-    "title": "CareerMate-AI",
-    "summary": "AI-powered career assistance app built with Dart",
-    "url": "https://github.com/SamiaaZahid/CareerMate-AI"
+    "name": "GitDefender",
+    "description": "GitHub Action to scan PR and commit diffs for secrets and risky code patterns",
+    "topics": [
+      "code-review",
+      "github-actions",
+      "secret-scanning",
+      "security-scanner"
+    ],
+    "language": "Python",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/GitDefender",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:49:29Z"
   },
   {
-    "date": "2026-09",
-    "title": "samia-portfolio",
-    "summary": "Personal portfolio web app deployed on Vercel",
-    "url": "https://samia-portfolio-eight.vercel.app"
+    "name": "us-mortality-dashboard",
+    "description": "An interactive Streamlit dashboard for analyzing US mortality trends.",
+    "topics": [
+      "cdc-data",
+      "data-visualization",
+      "mortality-dashboard",
+      "python",
+      "streamlit"
+    ],
+    "language": "Python",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/us-mortality-dashboard",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:26:13Z"
   },
   {
-    "date": "2026-10",
-    "title": "ai-career-guidance",
-    "summary": "JavaScript career guidance web application",
-    "url": "https://github.com/SamiaaZahid/ai-career-guidance"
+    "name": "voice-assistant",
+    "description": "A browser-based voice assistant powered by Gemini AI and Web Speech API",
+    "topics": [
+      "gemini-api",
+      "javascript",
+      "voice-assistant",
+      "web-speech-api"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/voice-assistant",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:26:11Z"
   },
   {
-    "date": "2026-11",
-    "title": "Git-history-explorer",
-    "summary": "Interactive git history visualization monorepo",
-    "url": "https://github.com/SamiaaZahid/Git-history-explorer"
+    "name": "aws-portfolio",
+    "description": "Personal portfolio website deployed on AWS EC2 running Ubuntu and Apache",
+    "topics": [
+      "apache2",
+      "aws-ec2",
+      "linux-fundamentals",
+      "portfolio-website"
+    ],
+    "language": "",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/aws-portfolio",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:26:06Z"
   },
   {
-    "date": "2026-12",
-    "title": "oris",
-    "summary": "Multi-role AI translation SaaS with live voice-to-voice and document OCR",
-    "url": "https://github.com/SamiaaZahid/oris"
+    "name": "word-guessing-game",
+    "description": "A simple two-player word-guessing game built with Streamlit.",
+    "topics": [
+      "hangman",
+      "python",
+      "streamlit",
+      "word-game"
+    ],
+    "language": "Python",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/word-guessing-game",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:26:03Z"
+  },
+  {
+    "name": "ride-hailing-system",
+    "description": "A C++ object-oriented ride-hailing system simulation",
+    "topics": [
+      "c-plus-plus",
+      "object-oriented-programming",
+      "oop-project",
+      "ride-hailing"
+    ],
+    "language": "C++",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/ride-hailing-system",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:26:00Z"
+  },
+  {
+    "name": "CareerMate-AI",
+    "description": "An AI-powered Flutter mobile app for career guidance and resume analysis.",
+    "topics": [
+      "career-guidance",
+      "dart",
+      "flutter",
+      "google-gemini",
+      "resume-builder"
+    ],
+    "language": "Dart",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/CareerMate-AI",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:25:50Z"
+  },
+  {
+    "name": "Introduction-to-Artificial-Intelligence",
+    "description": "Introductory labs and materials for artificial intelligence",
+    "topics": [
+      "ai-labs",
+      "artificial-intelligence",
+      "jupyter-notebook",
+      "machine-learning"
+    ],
+    "language": "Jupyter Notebook",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/Introduction-to-Artificial-Intelligence",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:25:45Z"
+  },
+  {
+    "name": "Team-Stark",
+    "description": "AI-powered project manager transforming meeting transcripts into structured tasks",
+    "topics": [
+      "ai-project-management",
+      "meeting-transcript-extractor",
+      "python",
+      "role-based-access-control"
+    ],
+    "language": "Python",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/Team-Stark",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:25:40Z"
+  },
+  {
+    "name": "Verity-AI",
+    "description": "Autonomous research agent leveraging Tavily search and Nebius models for verified insights",
+    "topics": [
+      "ai-agent",
+      "llm-verification",
+      "research-assistant",
+      "streamlit"
+    ],
+    "language": "Python",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/Verity-AI",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:25:37Z"
+  },
+  {
+    "name": "AI-ML-Assignment",
+    "description": "Collection of machine learning and artificial intelligence assignments",
+    "topics": [
+      "artificial-intelligence",
+      "computer-vision",
+      "jupyter-notebook",
+      "machine-learning",
+      "nlp"
+    ],
+    "language": "Jupyter Notebook",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/AI-ML-Assignment",
+    "homepage": "",
+    "updated_at": "2027-01-01T15:25:30Z"
+  },
+  {
+    "name": "ai-quiz-generator",
+    "description": "An AI-powered quiz generator built with Next.js and JavaScript",
+    "topics": [
+      "ai-quiz-generator",
+      "javascript",
+      "nextjs",
+      "quiz-app"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/ai-quiz-generator",
+    "homepage": "https://ai-quiz-generator-sia20.vercel.app",
+    "updated_at": "2027-01-01T15:25:25Z"
+  },
+  {
+    "name": "ai-career-guidance",
+    "description": "AI-powered career planning and recommendation platform",
+    "topics": [
+      "ai-advisor",
+      "career-guidance",
+      "gemini-ai",
+      "nextjs",
+      "skill-assessment"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/ai-career-guidance",
+    "homepage": "https://ai-career-guidance-vert.vercel.app",
+    "updated_at": "2027-01-01T15:25:18Z"
+  },
+  {
+    "name": "oris",
+    "description": "Multi-role AI translation SaaS platform with live voice-to-voice, document OCR, RTL support, and Gemini API.",
+    "topics": [
+      "ai-translation",
+      "gemini-api",
+      "nextjs",
+      "supabase",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/oris",
+    "homepage": "https://oris-jade.vercel.app",
+    "updated_at": "2027-01-01T15:25:16Z"
+  },
+  {
+    "name": "Git-history-explorer",
+    "description": "Interactive web workspace for exploring Git commit history and dependency graphs",
+    "topics": [
+      "dependency-graph",
+      "git",
+      "repository-insights",
+      "typescript",
+      "visualization"
+    ],
+    "language": "TypeScript",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/Git-history-explorer",
+    "homepage": "https://git-explorer-gold.vercel.app",
+    "updated_at": "2027-01-01T15:25:13Z"
+  },
+  {
+    "name": "SamiaaZahid",
+    "description": "",
+    "topics": [],
+    "language": "Python",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/SamiaaZahid",
+    "homepage": "",
+    "updated_at": "2027-01-01T14:08:15Z"
+  },
+  {
+    "name": "ScamShield-AI",
+    "description": "Privacy-first hybrid AI cyber defense platform powered by on-device heuristics, PII scrubbing, and Firebase AI Logic.",
+    "topics": [
+      "fraud-detection",
+      "phishing-detection",
+      "privacy-first",
+      "react",
+      "typescript",
+      "firebase"
+    ],
+    "language": "TypeScript",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/ScamShield-AI",
+    "homepage": "https://scamshield-ai-15e94.web.app/",
+    "updated_at": "2026-12-19T16:22:05Z"
+  },
+  {
+    "name": "samia-portfolio",
+    "description": "Personal portfolio website featuring AI and robotics projects with an integrated Gemini API chatbot assistant.",
+    "topics": [
+      "portfolio",
+      "artificial-intelligence",
+      "robotics",
+      "html-css-js",
+      "gemini-api"
+    ],
+    "language": "HTML",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/samia-portfolio",
+    "homepage": "https://samia-portfolio-eight.vercel.app",
+    "updated_at": "2026-12-19T16:21:59Z"
   }
 ]
