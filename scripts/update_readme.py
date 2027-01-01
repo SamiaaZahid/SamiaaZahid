@@ -88,6 +88,19 @@ def fetch_owner_repos(owner: str, token: str | None) -> list[dict]:
     return filtered[:TOP_N]
 
 
+FALLBACK_DESCRIPTIONS = {
+    "ai-career-guidance": "AI-powered career guidance web app (Wayfinder)",
+    "us-mortality-dashboard": "Interactive CDC mortality analytics dashboard built with Streamlit and Plotly",
+    "voice-assistant": "Browser-based AI voice assistant built with Web Speech API and Gemini",
+    "word-guessing-game": "Python word-guessing CLI game",
+    "aws-portfolio": "Personal portfolio deployment on AWS EC2 with Apache2",
+    "introduction-to-artificial-intelligence": "Course notebooks and AI fundamentals experiments",
+    "careermate-ai": "Flutter mobile app for AI-assisted career guidance",
+    "ride-hailing-system": "C++ ride-hailing system implementation",
+    "team-stark": "Hackathon project — Top 6 Finalist",
+}
+
+
 def escape_cell(value: str) -> str:
     collapsed = " ".join(value.split())
     return collapsed.replace("|", "\\|")
@@ -102,7 +115,10 @@ def render_table(repos: list[dict]) -> str:
         name = repo.get("name") or "—"
         html_url = repo.get("html_url") or ""
         project = f"[{escape_cell(name)}]({html_url})" if html_url else escape_cell(name)
-        description = escape_cell(repo.get("description") or "") or "—"
+        raw_desc = (repo.get("description") or "").strip()
+        if not raw_desc:
+            raw_desc = FALLBACK_DESCRIPTIONS.get(name.lower(), "")
+        description = escape_cell(raw_desc) or "—"
         language = escape_cell(repo.get("language") or "") or "—"
         stars = str(repo.get("stargazers_count", 0))
         lines.append(f"| {project} | {description} | {language} | {stars} |")
