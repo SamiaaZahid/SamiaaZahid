@@ -149,6 +149,90 @@ def select_gitignore(language: str, file_names: list[str]) -> tuple[str, str]:
         return "cpp", GITIGNORE_TEMPLATES["cpp"]
     return "default", GITIGNORE_TEMPLATES["default"]
 
+
+def _badge(label: str, value: str, color: str, link: str = "") -> str:
+    l_enc = urllib.parse.quote(label.replace("-", "--"), safe="")
+    v_enc = urllib.parse.quote(value.replace("-", "--"), safe="")
+    img = f"![{label}: {value}](https://img.shields.io/badge/{l_enc}-{v_enc}-{color}?style=flat-square)"
+    return f"[{img}]({link})" if link else img
+
+
+def build_badge_strip(repo: dict, ctx: dict | None, readme_text: str = "") -> str:
+    """Build a single-line flat shields.io badge strip strictly from repo evidence."""
+    badges: list[str] = []
+    files_list = [f.lower() for f in (ctx or {}).get("top_level_files", [])]
+    manifests = (ctx or {}).get("manifests", {})
+    snippets = (ctx or {}).get("code_snippets", {})
+    corpus = "\n".join(
+        [
+            " ".join(files_list),
+            "\n".join(manifests.values()),
+            "\n".join(snippets.values()),
+            readme_text[:3000],
+        ]
+    ).lower()
+    lang = (repo.get("language") or "").strip().lower()
+
+    # License
+    lic = repo.get("license") or {}
+    spdx = str(lic.get("spdx_id") or "").strip()
+    if spdx and spdx.upper() != "NOASSERTION":
+        badges.append(_badge("License", spdx, "1f6feb"))
+
+    # Primary framework / language (deduplicated, grounded)
+    if any(f.startswith("next.config") for f in files_list) or re.search(r'"next"\s*:', corpus):
+        badges.append(_badge("Framework", "Next.js", "0d1117"))
+    if "pubspec.yaml" in files_list or lang == "dart":
+        badges.append(_badge("Framework", "Flutter", "02569b"))
+    if re.search(r"\bfastapi\b", corpus):
+        badges.append(_badge("Framework", "FastAPI", "009688"))
+    if re.search(r"\bstreamlit\b", corpus):
+        badges.append(_badge("Framework", "Streamlit", "ff4b4b"))
+    if lang == "typescript" or re.search(r'"typescript"\s*:', corpus):
+        badges.append(_badge("Language", "TypeScript", "3178c6"))
+    elif lang == "python" or any(f in files_list for f in ("requirements.txt", "pyproject.toml")):
+        badges.append(_badge("Language", "Python", "3776ab"))
+    elif lang == "c++":
+        badges.append(_badge("Language", "C++", "00599c"))
+
+    # Database / backend
+    if re.search(r"\bsupabase\b", corpus):
+        badges.append(_badge("Database", "Supabase", "3ecf8e"))
+    elif re.search(r"\b(?:postgresql|postgres|psycopg)\b", corpus):
+        badges.append(_badge("Database", "PostgreSQL", "336791"))
+    elif re.search(r"\bsqlite\b", corpus):
+        badges.append(_badge("Database", "SQLite", "003b57"))
+
+    # AI / LLM provider
+    if re.search(r"\b(?:gemini|google-genai|google/genai|google-generativeai|generativelanguage)\b", corpus):
+        badges.append(_badge("AI", "Gemini API", "4285f4"))
+    if re.search(r"\bnebius\b", corpus):
+        badges.append(_badge("AI", "Nebius", "6f42c1"))
+
+    # Live demo (only if homepage URL is actually set)
+    homepage = (repo.get("homepage") or "").strip()
+    if homepage.startswith(("https://", "http://")):
+        badges.append(_badge("Live Demo", "Vercel" if "vercel.app" in homepage else "Online", "2ea44f", link=homepage))
+
+    return " ".join(badges)
+
+
+def insert_badges_after_h1(readme_text: str, badge_line: str) -> str:
+    """Insert badge_line right below the first H1 heading (idempotent)."""
+    if not badge_line or "img.shields.io" in readme_text:
+        return readme_text
+    nl = "\r\n" if "\r\n" in readme_text else "\n"
+    lines = readme_text.split(nl)
+    for idx, line in enumerate(lines):
+        if line.lstrip().startswith("# ") and not line.lstrip().startswith("## "):
+            # Avoid double blank lines right after H1
+            rest = lines[idx + 1 :]
+            while rest and rest[0].strip() == "":
+                rest.pop(0)
+            new_lines = lines[: idx + 1] + ["", badge_line, ""] + rest
+            return nl.join(new_lines)
+    return f"{badge_line}{nl}{nl}{readme_text}"
+
 # Ignore scanner/rule-definition files to prevent false positives on regex definitions.
 IGNORED_SCAN_FILES = {
     ("SamiaaZahid", "scripts/github_agent.py"),
@@ -561,6 +645,7 @@ def main() -> int:
     repos = fetch_public_repos(owner, read_token)
     meta_logs: list[str] = []
     readme_logs: list[str] = []
+    badge_logs: list[str] = []
     hygiene_logs: list[str] = []
     sec_logs: list[str] = []
     mode_label = "read/write (GH_ADMIN_TOKEN)" if can_write else "read-only (GITHUB_TOKEN fallback)"
@@ -603,9 +688,12 @@ def main() -> int:
             except Exception as exc:
                 sec_logs.append(f"`{name}`: scan skipped ({exc})")
 
-        # Fetch README only when needed for modules 1 or 2
+        # Fetch README only when needed for modules 1, 2, or badge injection
         needs_meta = (not archived and not is_profile) and (not desc or len(topics) == 0)
-        should_check_readme = (not archived and not is_profile) and (prev.get("readme_sha") != head_sha or not prev.get("readme_ok"))
+        needs_badge_check = (not archived and not is_profile) and not prev.get("badges_done")
+        should_check_readme = (not archived and not is_profile) and (
+            prev.get("readme_sha") != head_sha or not prev.get("readme_ok") or needs_badge_check
+        )
 
         readme_text = ""
         readme_sha = ""
@@ -623,10 +711,11 @@ def main() -> int:
                 readme_logs.append(f"`{name}`: README check skipped ({exc})")
 
         ctx = None
-        if (needs_meta or needs_readme) and gemini_key:
+        need_ctx_for_badges = needs_badge_check and not needs_readme and bool(readme_text) and "img.shields.io" not in readme_text
+        if ((needs_meta or needs_readme) and gemini_key) or need_ctx_for_badges:
             meta_already_done = prev.get("meta_sha") == head_sha and head_sha != ""
             need_deep = needs_readme and (prev.get("readme_sha") != head_sha or not prev.get("readme_sha"))
-            if (needs_meta and not meta_already_done) or need_deep:
+            if (needs_meta and not meta_already_done) or need_deep or need_ctx_for_badges:
                 try:
                     ctx = fetch_repo_context(owner, name, read_token, deep=need_deep)
                 except Exception as exc:
@@ -664,10 +753,12 @@ def main() -> int:
             except Exception as exc:
                 meta_logs.append(f"`{name}`: metadata skipped ({exc})")
 
-        # Module 2: Auto-README generator (ClauseGuard reference structure)
+        # Module 2: Auto-README generator (ClauseGuard reference structure + shields.io badges)
         if needs_readme and gemini_key and ctx is not None and prev.get("readme_sha") != head_sha:
             try:
                 md = generate_readme_md(repo, ctx, gemini_key)
+                badge_line = build_badge_strip(repo, ctx, md)
+                md = insert_badges_after_h1(md, badge_line)
                 if can_write:
                     put_payload: dict[str, object] = {
                         "message": "docs: generate README from repository code [skip ci]",
@@ -683,11 +774,39 @@ def main() -> int:
                     )
                     readme_logs.append(f"`{name}`: committed generated {readme_path} ({len(md)} chars)")
                     prev["readme_ok"] = True
+                    prev["badges_done"] = True
                 else:
                     readme_logs.append(f"`{name}`: [dry-run] generated {readme_path} ({len(md)} chars)")
                 prev["readme_sha"] = head_sha
             except Exception as exc:
                 readme_logs.append(f"`{name}`: README generation skipped ({exc})")
+        elif needs_badge_check and not needs_readme and readme_text:
+            if "img.shields.io" in readme_text:
+                prev["badges_done"] = True
+            elif ctx is not None:
+                badge_line = build_badge_strip(repo, ctx, readme_text)
+                updated_md = insert_badges_after_h1(readme_text, badge_line)
+                if badge_line and updated_md != readme_text:
+                    try:
+                        if can_write:
+                            gh_request(
+                                "PUT",
+                                f"{API_BASE}/repos/{urllib.parse.quote(owner)}/{urllib.parse.quote(name)}/contents/{urllib.parse.quote(readme_path)}",
+                                admin_token,
+                                payload={
+                                    "message": "docs: add stack and metadata badges [skip ci]",
+                                    "content": base64.b64encode(updated_md.encode("utf-8")).decode("ascii"),
+                                    "sha": readme_sha,
+                                },
+                            )
+                            badge_logs.append(f"`{name}`: inserted badge strip into {readme_path}")
+                            prev["badges_done"] = True
+                        else:
+                            badge_logs.append(f"`{name}`: [dry-run] would insert badge strip into {readme_path}")
+                    except Exception as exc:
+                        badge_logs.append(f"`{name}`: badge update skipped ({exc})")
+                elif not badge_line:
+                    prev["badges_done"] = True
 
         # Module 5: Hygiene & Gap Auto-Filler (LICENSE, .gitignore, SECURITY.md) — never overwrite existing files
         if not archived and not is_profile and (not prev.get("hygiene_done") or is_new_sha):
@@ -735,6 +854,7 @@ def main() -> int:
             "meta_sha": prev.get("meta_sha", ""),
             "readme_sha": prev.get("readme_sha", ""),
             "readme_ok": bool(prev.get("readme_ok", False)),
+            "badges_done": bool(prev.get("badges_done", False)),
             "hygiene_done": bool(prev.get("hygiene_done", False)),
         }
 
@@ -768,6 +888,8 @@ def main() -> int:
     lines.extend(f"- {x}" for x in meta_logs) if meta_logs else lines.append("- No metadata updates needed or Gemini key unset.")
     lines.extend(["", "### Auto-README Generator"])
     lines.extend(f"- {x}" for x in readme_logs) if readme_logs else lines.append("- All non-archived repos have a README (>=80 chars) or Gemini key unset.")
+    lines.extend(["", "### README Badges"])
+    lines.extend(f"- {x}" for x in badge_logs) if badge_logs else lines.append("- All checked repos already include shields.io badges.")
     lines.extend(["", "### Hygiene & Gap Auto-Filler"])
     lines.extend(f"- {x}" for x in hygiene_logs) if hygiene_logs else lines.append("- All checked repos have LICENSE, .gitignore, and SECURITY.md.")
     lines.extend(["", "### Security Scan"])
