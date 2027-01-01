@@ -41,3 +41,19 @@
 | [ride-hailing-system](https://github.com/SamiaaZahid/ride-hailing-system) | — | C++ | 1 |
 | [Team-Stark](https://github.com/SamiaaZahid/Team-Stark) | — | Python | 1 |
 <!-- PROJECTS:END -->
+
+## Currently Building
+
+<!-- BUILDING:START -->
+- **[oris](https://github.com/SamiaaZahid/oris)** (TypeScript) — Multi-role AI translation SaaS platform with live voice-to-voice, document OCR, RTL support, and Gemini API.
+- **[Git-history-explorer](https://github.com/SamiaaZahid/Git-history-explorer)** (TypeScript) — Interactive git history visualization monorepo.
+- **[ai-career-guidance](https://github.com/SamiaaZahid/ai-career-guidance)** (JavaScript) — Active development.
+- **[us-mortality-dashboard](https://github.com/SamiaaZahid/us-mortality-dashboard)** (Python) — Active development.
+<!-- BUILDING:END -->
+
+## Project Timeline
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg" />
+  <img src="./assets/timeline-dark.svg" width="100%" alt="Project timeline" />
+</picture>

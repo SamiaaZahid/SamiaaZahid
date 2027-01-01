@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="458" viewBox="0 0 860 458" role="img" aria-label="Project timeline">
+  <rect width="860" height="458" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <text x="32" y="34" fill="#e6edf3" font-size="15" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">Project Timeline</text>
+  <line x1="132" y1="82" x2="132" y2="378" stroke="#30363d" stroke-width="1.5" />
+  <text x="112" y="86" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2026-08</text>
+  <circle cx="132" cy="82" r="5" fill="#e6edf3" stroke="#0d1117" stroke-width="2" />
+  <rect x="156" y="60" width="672" height="52" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="172" y="81" fill="#e6edf3" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">CareerMate-AI</text>
+  <text x="172" y="100" fill="#8b949e" font-size="12" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">AI-powered career assistance app built with Dart</text>
+  <text x="112" y="160" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2026-09</text>
+  <circle cx="132" cy="156" r="5" fill="#e6edf3" stroke="#0d1117" stroke-width="2" />
+  <rect x="156" y="134" width="672" height="52" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="172" y="155" fill="#e6edf3" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">samia-portfolio</text>
+  <text x="172" y="174" fill="#8b949e" font-size="12" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">Personal portfolio web app deployed on Vercel</text>
+  <text x="112" y="234" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2026-10</text>
+  <circle cx="132" cy="230" r="5" fill="#e6edf3" stroke="#0d1117" stroke-width="2" />
+  <rect x="156" y="208" width="672" height="52" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="172" y="229" fill="#e6edf3" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">ai-career-guidance</text>
+  <text x="172" y="248" fill="#8b949e" font-size="12" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">JavaScript career guidance web application</text>
+  <text x="112" y="308" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2026-11</text>
+  <circle cx="132" cy="304" r="5" fill="#e6edf3" stroke="#0d1117" stroke-width="2" />
+  <rect x="156" y="282" width="672" height="52" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="172" y="303" fill="#e6edf3" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">Git-history-explorer</text>
+  <text x="172" y="322" fill="#8b949e" font-size="12" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">Interactive git history visualization monorepo</text>
+  <text x="112" y="382" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2026-12</text>
+  <circle cx="132" cy="378" r="5" fill="#e6edf3" stroke="#0d1117" stroke-width="2" />
+  <rect x="156" y="356" width="672" height="52" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="172" y="377" fill="#e6edf3" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">oris</text>
+  <text x="172" y="396" fill="#8b949e" font-size="12" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">Multi-role AI translation SaaS with live voice-to-voice and document OCR</text>
+</svg>

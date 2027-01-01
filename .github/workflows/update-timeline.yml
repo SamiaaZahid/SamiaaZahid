@@ -1,0 +1,50 @@
+name: Update Timeline SVG
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/projects.json"
+      - "scripts/generate_timeline.py"
+      - ".github/workflows/update-timeline.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-timeline-svg
+  cancel-in-progress: true
+
+jobs:
+  render:
+    name: Generate dual light/dark timeline SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render timeline SVGs
+        run: python scripts/generate_timeline.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- assets/timeline-light.svg assets/timeline-dark.svg; then
+            echo "Timeline SVGs are unchanged."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/timeline-light.svg assets/timeline-dark.svg
+          git commit -m "chore: update timeline SVGs [skip ci]"
+          git push
