@@ -30,16 +30,16 @@
 <!-- PROJECTS:START -->
 | Project | Description | Language | Stars |
 | --- | --- | --- | --- |
+| [MeowSense](https://github.com/SamiaaZahid/MeowSense) | A cat meow analyzer powered by Google YAMNet embeddings and a Keras classifier, built with HTML and JavaScript. | HTML | 0 |
 | [us-mortality-dashboard](https://github.com/SamiaaZahid/us-mortality-dashboard) | An interactive Streamlit dashboard for analyzing US mortality trends. | Python | 1 |
+| [samia-portfolio](https://github.com/SamiaaZahid/samia-portfolio) | Personal portfolio website featuring AI and robotics projects with an integrated Gemini API chatbot assistant. | HTML | 1 |
+| [ScamShield-AI](https://github.com/SamiaaZahid/ScamShield-AI) | Privacy-first hybrid AI cyber defense platform powered by on-device heuristics, PII scrubbing, and Firebase AI Logic. | TypeScript | 1 |
+| [GitDefender](https://github.com/SamiaaZahid/GitDefender) | GitHub Action to scan PR and commit diffs for secrets and risky code patterns | Python | 1 |
 | [voice-assistant](https://github.com/SamiaaZahid/voice-assistant) | A browser-based voice assistant powered by Gemini AI and Web Speech API | JavaScript | 1 |
 | [aws-portfolio](https://github.com/SamiaaZahid/aws-portfolio) | Personal portfolio website deployed on AWS EC2 running Ubuntu and Apache | — | 1 |
 | [word-guessing-game](https://github.com/SamiaaZahid/word-guessing-game) | A simple two-player word-guessing game built with Streamlit. | Python | 1 |
 | [ride-hailing-system](https://github.com/SamiaaZahid/ride-hailing-system) | A C++ object-oriented ride-hailing system simulation | C++ | 1 |
 | [CareerMate-AI](https://github.com/SamiaaZahid/CareerMate-AI) | An AI-powered Flutter mobile app for career guidance and resume analysis. | Dart | 1 |
-| [Introduction-to-Artificial-Intelligence](https://github.com/SamiaaZahid/Introduction-to-Artificial-Intelligence) | Introductory labs and materials for artificial intelligence | Jupyter Notebook | 1 |
-| [Team-Stark](https://github.com/SamiaaZahid/Team-Stark) | AI-powered project manager transforming meeting transcripts into structured tasks | Python | 1 |
-| [Verity-AI](https://github.com/SamiaaZahid/Verity-AI) | Autonomous research agent leveraging Tavily search and Nebius models for verified insights | Python | 1 |
-| [AI-ML-Assignment](https://github.com/SamiaaZahid/AI-ML-Assignment) | Collection of machine learning and artificial intelligence assignments | Jupyter Notebook | 1 |
 <!-- PROJECTS:END -->
 
 ## Currently Building
