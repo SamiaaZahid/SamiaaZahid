@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-08",
+    "title": "CareerMate-AI",
+    "summary": "AI-powered career assistance app built with Dart",
+    "url": "https://github.com/SamiaaZahid/CareerMate-AI"
+  },
+  {
+    "date": "2026-09",
+    "title": "samia-portfolio",
+    "summary": "Personal portfolio web app deployed on Vercel",
+    "url": "https://samia-portfolio-eight.vercel.app"
+  },
+  {
+    "date": "2026-10",
+    "title": "ai-career-guidance",
+    "summary": "JavaScript career guidance web application",
+    "url": "https://github.com/SamiaaZahid/ai-career-guidance"
+  },
+  {
+    "date": "2026-11",
+    "title": "Git-history-explorer",
+    "summary": "Interactive git history visualization monorepo",
+    "url": "https://github.com/SamiaaZahid/Git-history-explorer"
+  },
+  {
+    "date": "2026-12",
+    "title": "oris",
+    "summary": "Multi-role AI translation SaaS with live voice-to-voice and document OCR",
+    "url": "https://github.com/SamiaaZahid/oris"
+  }
+]
