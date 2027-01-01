@@ -25,3 +25,19 @@
   <img src="https://www.gitskins.com/api/section/atlas-log?username=samiaazahid&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
+## Latest Projects
+
+<!-- PROJECTS:START -->
+| Project | Description | Language | Stars |
+| --- | --- | --- | --- |
+| [oris](https://github.com/SamiaaZahid/oris) | Multi-role AI translation SaaS platform with live voice-to-voice, document OCR, RTL support, and Gemini API. | TypeScript | 1 |
+| [ai-career-guidance](https://github.com/SamiaaZahid/ai-career-guidance) | — | JavaScript | 1 |
+| [us-mortality-dashboard](https://github.com/SamiaaZahid/us-mortality-dashboard) | — | Python | 1 |
+| [voice-assistant](https://github.com/SamiaaZahid/voice-assistant) | — | JavaScript | 1 |
+| [word-guessing-game](https://github.com/SamiaaZahid/word-guessing-game) | — | Python | 1 |
+| [aws-portfolio](https://github.com/SamiaaZahid/aws-portfolio) | — | — | 1 |
+| [Introduction-to-Artificial-Intelligence](https://github.com/SamiaaZahid/Introduction-to-Artificial-Intelligence) | — | Jupyter Notebook | 1 |
+| [CareerMate-AI](https://github.com/SamiaaZahid/CareerMate-AI) | — | Dart | 1 |
+| [ride-hailing-system](https://github.com/SamiaaZahid/ride-hailing-system) | — | C++ | 1 |
+| [Team-Stark](https://github.com/SamiaaZahid/Team-Stark) | — | Python | 1 |
+<!-- PROJECTS:END -->
