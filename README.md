@@ -45,10 +45,10 @@
 ## Currently Building
 
 <!-- BUILDING:START -->
-- **[oris](https://github.com/SamiaaZahid/oris)** (TypeScript) — Multi-role AI translation SaaS platform with live voice-to-voice, document OCR, RTL support, and Gemini API.
-- **[Git-history-explorer](https://github.com/SamiaaZahid/Git-history-explorer)** (TypeScript) — Interactive git history visualization monorepo.
-- **[ai-career-guidance](https://github.com/SamiaaZahid/ai-career-guidance)** (JavaScript) — Active development.
-- **[us-mortality-dashboard](https://github.com/SamiaaZahid/us-mortality-dashboard)** (Python) — Active development.
+- **[Git-history-explorer](https://github.com/SamiaaZahid/Git-history-explorer)** (TypeScript, `9e05324`) — Building a Git history explorer and automated case-study generator tool.
+- **[oris](https://github.com/SamiaaZahid/oris)** (TypeScript, `2b5674a`) — Building a multi-role AI translation SaaS platform with live voice and document OCR.
+- **[ai-career-guidance](https://github.com/SamiaaZahid/ai-career-guidance)** (JavaScript, `836964c`) — Building an artificial intelligence platform to provide personalized career guidance and advice.
+- **[samia-portfolio](https://github.com/SamiaaZahid/samia-portfolio)** (HTML, `aed1a8a`) — This repository is building a personal professional portfolio website.
 <!-- BUILDING:END -->
 
 ## Project Timeline
