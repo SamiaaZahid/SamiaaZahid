@@ -30,7 +30,7 @@
 <!-- PROJECTS:START -->
 | Project | Description | Language | Stars |
 | --- | --- | --- | --- |
-| [MeowSense](https://github.com/SamiaaZahid/MeowSense) | A cat meow analyzer powered by Google YAMNet embeddings and a Keras classifier, built with HTML and JavaScript. | HTML | 0 |
+| [MeowSense](https://github.com/SamiaaZahid/MeowSense) | A cat meow analyzer powered by Google YAMNet embeddings and a Keras classifier, built with HTML and JavaScript. | HTML | 1 |
 | [us-mortality-dashboard](https://github.com/SamiaaZahid/us-mortality-dashboard) | An interactive Streamlit dashboard for analyzing US mortality trends. | Python | 1 |
 | [samia-portfolio](https://github.com/SamiaaZahid/samia-portfolio) | Personal portfolio website featuring AI and robotics projects with an integrated Gemini API chatbot assistant. | HTML | 1 |
 | [ScamShield-AI](https://github.com/SamiaaZahid/ScamShield-AI) | Privacy-first hybrid AI cyber defense platform powered by on-device heuristics, PII scrubbing, and Firebase AI Logic. | TypeScript | 1 |
