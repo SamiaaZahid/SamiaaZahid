@@ -31,15 +31,15 @@
 | Project | Description | Language | Stars |
 | --- | --- | --- | --- |
 | [oris](https://github.com/SamiaaZahid/oris) | Multi-role AI translation SaaS platform with live voice-to-voice, document OCR, RTL support, and Gemini API. | TypeScript | 1 |
-| [ai-career-guidance](https://github.com/SamiaaZahid/ai-career-guidance) | — | JavaScript | 1 |
-| [us-mortality-dashboard](https://github.com/SamiaaZahid/us-mortality-dashboard) | — | Python | 1 |
-| [voice-assistant](https://github.com/SamiaaZahid/voice-assistant) | — | JavaScript | 1 |
-| [word-guessing-game](https://github.com/SamiaaZahid/word-guessing-game) | — | Python | 1 |
-| [aws-portfolio](https://github.com/SamiaaZahid/aws-portfolio) | — | — | 1 |
-| [Introduction-to-Artificial-Intelligence](https://github.com/SamiaaZahid/Introduction-to-Artificial-Intelligence) | — | Jupyter Notebook | 1 |
-| [CareerMate-AI](https://github.com/SamiaaZahid/CareerMate-AI) | — | Dart | 1 |
-| [ride-hailing-system](https://github.com/SamiaaZahid/ride-hailing-system) | — | C++ | 1 |
-| [Team-Stark](https://github.com/SamiaaZahid/Team-Stark) | — | Python | 1 |
+| [ai-career-guidance](https://github.com/SamiaaZahid/ai-career-guidance) | AI-powered career guidance web app (Wayfinder) | JavaScript | 1 |
+| [us-mortality-dashboard](https://github.com/SamiaaZahid/us-mortality-dashboard) | Interactive CDC mortality analytics dashboard built with Streamlit and Plotly | Python | 1 |
+| [voice-assistant](https://github.com/SamiaaZahid/voice-assistant) | Browser-based AI voice assistant built with Web Speech API and Gemini | JavaScript | 1 |
+| [word-guessing-game](https://github.com/SamiaaZahid/word-guessing-game) | Python word-guessing CLI game | Python | 1 |
+| [aws-portfolio](https://github.com/SamiaaZahid/aws-portfolio) | Personal portfolio deployment on AWS EC2 with Apache2 | — | 1 |
+| [Introduction-to-Artificial-Intelligence](https://github.com/SamiaaZahid/Introduction-to-Artificial-Intelligence) | Course notebooks and AI fundamentals experiments | Jupyter Notebook | 1 |
+| [CareerMate-AI](https://github.com/SamiaaZahid/CareerMate-AI) | Flutter mobile app for AI-assisted career guidance | Dart | 1 |
+| [ride-hailing-system](https://github.com/SamiaaZahid/ride-hailing-system) | C++ ride-hailing system implementation | C++ | 1 |
+| [Team-Stark](https://github.com/SamiaaZahid/Team-Stark) | Hackathon project — Top 6 Finalist | Python | 1 |
 <!-- PROJECTS:END -->
 
 ## Currently Building
