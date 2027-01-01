@@ -1,3 +1,76 @@
 {
-  "repos": {}
+  "repos": {
+    "AI-ML-Assignment": {
+      "meta_sha": "58cf1545a26a",
+      "sha": "58cf1545a26a"
+    },
+    "CareerMate-AI": {
+      "meta_sha": "1770df486d11",
+      "sha": "1770df486d11"
+    },
+    "Git-history-explorer": {
+      "meta_sha": "9e053248a3be",
+      "sha": "9e053248a3be"
+    },
+    "GitDefender": {
+      "meta_sha": "df109b4f14f5",
+      "sha": "df109b4f14f5"
+    },
+    "Introduction-to-Artificial-Intelligence": {
+      "meta_sha": "8fd87613ab6c",
+      "sha": "8fd87613ab6c"
+    },
+    "SamiaaZahid": {
+      "meta_sha": "",
+      "sha": "ab49b40fd965"
+    },
+    "ScamShield-AI": {
+      "meta_sha": "",
+      "sha": "f5af22e98e28"
+    },
+    "Team-Stark": {
+      "meta_sha": "f0a4273d77e4",
+      "sha": "f0a4273d77e4"
+    },
+    "Verity-AI": {
+      "meta_sha": "abcf5634416e",
+      "sha": "abcf5634416e"
+    },
+    "ai-career-guidance": {
+      "meta_sha": "836964cfb56c",
+      "sha": "836964cfb56c"
+    },
+    "ai-quiz-generator": {
+      "meta_sha": "bab6dc9fc74f",
+      "sha": "bab6dc9fc74f"
+    },
+    "aws-portfolio": {
+      "meta_sha": "c318c09ee751",
+      "sha": "c318c09ee751"
+    },
+    "oris": {
+      "meta_sha": "2b5674a1518a",
+      "sha": "2b5674a1518a"
+    },
+    "ride-hailing-system": {
+      "meta_sha": "8e47433a151c",
+      "sha": "8e47433a151c"
+    },
+    "samia-portfolio": {
+      "meta_sha": "",
+      "sha": "aed1a8ab72c7"
+    },
+    "us-mortality-dashboard": {
+      "meta_sha": "11487634e848",
+      "sha": "11487634e848"
+    },
+    "voice-assistant": {
+      "meta_sha": "6ad4a47424b5",
+      "sha": "6ad4a47424b5"
+    },
+    "word-guessing-game": {
+      "meta_sha": "21729e5885df",
+      "sha": "21729e5885df"
+    }
+  }
 }
