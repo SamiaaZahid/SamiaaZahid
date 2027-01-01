@@ -31,6 +31,124 @@ TOPIC_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,49}$")
 SECURITY_ISSUE_TITLE = "Security Alert: Potential Secret or Risky Pattern"
 SECURITY_LABEL = "security"
 
+MIT_LICENSE_TEXT = """MIT License
+
+Copyright (c) 2027 Samia Zahid
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+"""
+
+SECURITY_POLICY_TEXT = """# Security Policy
+
+## Reporting a Vulnerability
+
+If you discover a security vulnerability in this repository, please do not open a public issue with sensitive details.
+
+Report it responsibly through one of the following:
+- GitHub Private Vulnerability Reporting (Security tab -> Report a vulnerability), if enabled on this repository.
+- Opening a minimal public issue asking for a private contact channel, without sharing exploit steps, tokens, or credentials.
+
+## Scope
+
+Please include a brief description of the affected file or behavior so the issue can be triaged and addressed quickly.
+"""
+
+GITIGNORE_TEMPLATES = {
+    "python": """__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+""",
+    "node": """node_modules/
+dist/
+build/
+.next/
+.turbo/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+""",
+    "flutter": """.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+""",
+    "cpp": """build/
+bin/
+out/
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.dylib
+*.dll
+.env
+.DS_Store
+Thumbs.db
+""",
+    "default": """.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+""",
+}
+
+
+def select_gitignore(language: str, file_names: list[str]) -> tuple[str, str]:
+    lang = language.lower()
+    lower_files = {f.lower() for f in file_names}
+    if "pubspec.yaml" in lower_files or lang == "dart":
+        return "flutter", GITIGNORE_TEMPLATES["flutter"]
+    if "package.json" in lower_files or lang in {"javascript", "typescript"}:
+        return "node", GITIGNORE_TEMPLATES["node"]
+    if any(f in lower_files for f in ("requirements.txt", "pyproject.toml", "pipfile")) or lang in {"python", "jupyter notebook"}:
+        return "python", GITIGNORE_TEMPLATES["python"]
+    if lang in {"c++", "c"} or any(f.endswith((".cpp", ".cc", ".cxx", ".h")) for f in lower_files):
+        return "cpp", GITIGNORE_TEMPLATES["cpp"]
+    return "default", GITIGNORE_TEMPLATES["default"]
+
 # Ignore scanner/rule-definition files to prevent false positives on regex definitions.
 IGNORED_SCAN_FILES = {
     ("SamiaaZahid", "scripts/github_agent.py"),
@@ -443,6 +561,7 @@ def main() -> int:
     repos = fetch_public_repos(owner, read_token)
     meta_logs: list[str] = []
     readme_logs: list[str] = []
+    hygiene_logs: list[str] = []
     sec_logs: list[str] = []
     mode_label = "read/write (GH_ADMIN_TOKEN)" if can_write else "read-only (GITHUB_TOKEN fallback)"
 
@@ -570,11 +689,53 @@ def main() -> int:
             except Exception as exc:
                 readme_logs.append(f"`{name}`: README generation skipped ({exc})")
 
+        # Module 5: Hygiene & Gap Auto-Filler (LICENSE, .gitignore, SECURITY.md) — never overwrite existing files
+        if not archived and not is_profile and (not prev.get("hygiene_done") or is_new_sha):
+            try:
+                _, root_listing, _ = gh_request(
+                    "GET",
+                    f"{API_BASE}/repos/{urllib.parse.quote(owner)}/{urllib.parse.quote(name)}/contents",
+                    read_token,
+                    allow_codes={403, 404},
+                )
+                if isinstance(root_listing, list):
+                    existing_names = {str(e.get("name") or "") for e in root_listing if isinstance(e, dict)}
+                    existing_lower = {e.lower() for e in existing_names}
+
+                    missing_items: list[tuple[str, str, str]] = []
+                    if not any(n in existing_lower for n in ("license", "license.md", "license.txt")):
+                        missing_items.append(("LICENSE", MIT_LICENSE_TEXT, "chore: add MIT LICENSE [skip ci]"))
+                    if ".gitignore" not in existing_lower:
+                        stack_name, gi_text = select_gitignore(repo.get("language") or "", list(existing_names))
+                        missing_items.append((".gitignore", gi_text, f"chore: add {stack_name} .gitignore [skip ci]"))
+                    if "security.md" not in existing_lower:
+                        missing_items.append(("SECURITY.md", SECURITY_POLICY_TEXT, "docs: add SECURITY.md reporting policy [skip ci]"))
+
+                    for target_path, content_str, commit_msg in missing_items:
+                        if can_write:
+                            gh_request(
+                                "PUT",
+                                f"{API_BASE}/repos/{urllib.parse.quote(owner)}/{urllib.parse.quote(name)}/contents/{target_path}",
+                                admin_token,
+                                payload={
+                                    "message": commit_msg,
+                                    "content": base64.b64encode(content_str.encode("utf-8")).decode("ascii"),
+                                },
+                            )
+                            hygiene_logs.append(f"`{name}`: added `{target_path}`")
+                        else:
+                            hygiene_logs.append(f"`{name}`: [dry-run] missing `{target_path}`")
+                    if can_write or not missing_items:
+                        prev["hygiene_done"] = True
+            except Exception as exc:
+                hygiene_logs.append(f"`{name}`: hygiene check skipped ({exc})")
+
         repo_state[name] = {
             "sha": head_sha or prev_sha,
             "meta_sha": prev.get("meta_sha", ""),
             "readme_sha": prev.get("readme_sha", ""),
             "readme_ok": bool(prev.get("readme_ok", False)),
+            "hygiene_done": bool(prev.get("hygiene_done", False)),
         }
 
     # Prune deleted repos
@@ -607,6 +768,8 @@ def main() -> int:
     lines.extend(f"- {x}" for x in meta_logs) if meta_logs else lines.append("- No metadata updates needed or Gemini key unset.")
     lines.extend(["", "### Auto-README Generator"])
     lines.extend(f"- {x}" for x in readme_logs) if readme_logs else lines.append("- All non-archived repos have a README (>=80 chars) or Gemini key unset.")
+    lines.extend(["", "### Hygiene & Gap Auto-Filler"])
+    lines.extend(f"- {x}" for x in hygiene_logs) if hygiene_logs else lines.append("- All checked repos have LICENSE, .gitignore, and SECURITY.md.")
     lines.extend(["", "### Security Scan"])
     lines.extend(f"- {x}" for x in sec_logs) if sec_logs else lines.append("- No secret or high-risk patterns detected in newly updated commits.")
     lines.append("")
