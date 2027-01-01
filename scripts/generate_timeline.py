@@ -44,9 +44,9 @@ def build_svg(projects: list[dict], theme_name: str) -> str:
     for idx, item in enumerate(projects):
         y = pad_top + idx * row_h
         cy = y + 26
-        date = html.escape(str(item.get("date", "")))
-        title = html.escape(str(item.get("title", "Untitled")))
-        summary = html.escape(str(item.get("summary", "")))
+        date = html.escape(str(item.get("date") or (item.get("updated_at") or "")[:7]))
+        title = html.escape(str(item.get("title") or item.get("name") or "Untitled"))
+        summary = html.escape(str(item.get("summary") or item.get("description") or item.get("language") or ""))
         if len(summary) > 78:
             summary = summary[:75].rstrip() + "..."
 
@@ -99,3 +99,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
