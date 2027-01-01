@@ -1,5 +1,38 @@
 [
   {
+    "name": "samia-portfolio",
+    "description": "Personal portfolio website featuring AI and robotics projects with an integrated Gemini API chatbot assistant.",
+    "topics": [
+      "artificial-intelligence",
+      "gemini-api",
+      "html-css-js",
+      "portfolio",
+      "robotics"
+    ],
+    "language": "HTML",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/samia-portfolio",
+    "homepage": "https://samia-portfolio-eight.vercel.app",
+    "updated_at": "2027-01-01T15:53:01Z"
+  },
+  {
+    "name": "ScamShield-AI",
+    "description": "Privacy-first hybrid AI cyber defense platform powered by on-device heuristics, PII scrubbing, and Firebase AI Logic.",
+    "topics": [
+      "firebase",
+      "fraud-detection",
+      "phishing-detection",
+      "privacy-first",
+      "react",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "stars": 1,
+    "html_url": "https://github.com/SamiaaZahid/ScamShield-AI",
+    "homepage": "https://scamshield-ai-15e94.web.app/",
+    "updated_at": "2027-01-01T15:52:57Z"
+  },
+  {
     "name": "GitDefender",
     "description": "GitHub Action to scan PR and commit diffs for secrets and risky code patterns",
     "topics": [
@@ -239,38 +272,5 @@
     "html_url": "https://github.com/SamiaaZahid/SamiaaZahid",
     "homepage": "",
     "updated_at": "2027-01-01T14:08:15Z"
-  },
-  {
-    "name": "ScamShield-AI",
-    "description": "Privacy-first hybrid AI cyber defense platform powered by on-device heuristics, PII scrubbing, and Firebase AI Logic.",
-    "topics": [
-      "fraud-detection",
-      "phishing-detection",
-      "privacy-first",
-      "react",
-      "typescript",
-      "firebase"
-    ],
-    "language": "TypeScript",
-    "stars": 1,
-    "html_url": "https://github.com/SamiaaZahid/ScamShield-AI",
-    "homepage": "https://scamshield-ai-15e94.web.app/",
-    "updated_at": "2026-12-19T16:22:05Z"
-  },
-  {
-    "name": "samia-portfolio",
-    "description": "Personal portfolio website featuring AI and robotics projects with an integrated Gemini API chatbot assistant.",
-    "topics": [
-      "portfolio",
-      "artificial-intelligence",
-      "robotics",
-      "html-css-js",
-      "gemini-api"
-    ],
-    "language": "HTML",
-    "stars": 1,
-    "html_url": "https://github.com/SamiaaZahid/samia-portfolio",
-    "homepage": "https://samia-portfolio-eight.vercel.app",
-    "updated_at": "2026-12-19T16:21:59Z"
   }
 ]
