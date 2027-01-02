@@ -45,10 +45,10 @@
 ## Currently Building
 
 <!-- BUILDING:START -->
-- **[Git-history-explorer](https://github.com/SamiaaZahid/Git-history-explorer)** (TypeScript, `9e05324`) — Building a Git history explorer and automated case-study generator tool.
-- **[oris](https://github.com/SamiaaZahid/oris)** (TypeScript, `2b5674a`) — Building a multi-role AI translation SaaS platform with live voice and document OCR.
-- **[ai-career-guidance](https://github.com/SamiaaZahid/ai-career-guidance)** (JavaScript, `836964c`) — Building an artificial intelligence platform to provide personalized career guidance and advice.
-- **[samia-portfolio](https://github.com/SamiaaZahid/samia-portfolio)** (HTML, `aed1a8a`) — This repository is building a personal professional portfolio website.
+- **[MeowSense](https://github.com/SamiaaZahid/MeowSense)** (HTML, `1b6e677`) — Building a web-based cat meow analyzer using Google YAMNet and a Keras classifier.
+- **[GitDefender](https://github.com/SamiaaZahid/GitDefender)** (Python, `e65341b`) — GitDefender is building a GitHub Action to scan diffs for secrets and risky patterns.
+- **[ai-quiz-generator](https://github.com/SamiaaZahid/ai-quiz-generator)** (JavaScript, `b6a1ceb`) — Building an AI-powered quiz generator application using Next.js and JavaScript.
+- **[AI-ML-Assignment](https://github.com/SamiaaZahid/AI-ML-Assignment)** (Jupyter Notebook, `044a146`) — Building a collection of artificial intelligence and machine learning academic assignments.
 <!-- BUILDING:END -->
 
 ## Project Timeline
